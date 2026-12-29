@@ -1,0 +1,15 @@
+body{background:#08090b}.sheet{background:#111216}.list,.card,.it,.week .on{background-color:#17181d}nav{background:#141519ee;backdrop-filter:blur(14px)}nav .mid{border-color:#08090b;animation:glow 3s infinite}
+@keyframes glow{50%{box-shadow:0 0 26px #2b96ff}}@keyframes up{from{opacity:0;transform:translateY(22px)}}@keyframes pop{50%{transform:scale(1.25) rotate(6deg)}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes draw{from{stroke-dashoffset:900}}@keyframes tw{50%{opacity:.15}}
+.in>*,.in .sheet>*{animation:up .55s backwards}.in>:nth-child(2){animation-delay:.07s}.in>:nth-child(3){animation-delay:.14s}.in>:nth-child(4){animation-delay:.21s}.in>:nth-child(n+5){animation-delay:.28s}
+.it:active svg{animation:pop .4s}.star{animation:tw 2.4s infinite}.grow{transform-box:fill-box;transform-origin:bottom;animation:up .8s}
+.face{animation:float 3.5s ease-in-out infinite;display:block;margin:auto}
+.moodcard{display:flex;align-items:center;gap:14px;width:100%;text-align:left;margin:8px 0;background:linear-gradient(120deg,color-mix(in srgb,var(--k) 30%,#111),#15161a)}.moodcard .face{width:54px;margin:0}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{text-align:left;padding:12px;background:linear-gradient(160deg,color-mix(in srgb,var(--k) 28%,#0c0c0e),#101013);animation:up .6s backwards}
+.dots{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,1fr);gap:3px;margin-top:10px}.dots i{aspect-ratio:1;border-radius:3px;background:#ffffff12}.dots i.f{background:var(--k)}
+.year{grid-template-rows:none;grid-auto-flow:row;grid-template-columns:repeat(19,1fr)}
+.over{position:fixed;inset:0;z-index:9;overflow:auto;padding:24px 20px;text-align:center;background:linear-gradient(color-mix(in srgb,var(--k) 35%,#000),#000 75%);animation:up .4s;transition:background .3s}.over>*{max-width:400px;margin-left:auto;margin-right:auto}.over .face{width:150px;margin-top:24px}.over input[type=range]{accent-color:var(--k);padding:0;background:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}.tags button{border-radius:30px;padding:8px 14px;border:1px solid transparent}.tags .on{border-color:var(--k);color:var(--k)}
+.white{background:#fff;color:#000;width:100%;display:block;margin-top:16px;border-radius:30px;font-weight:800}
+.line{fill:none;stroke:#cdea5a;stroke-width:3;stroke-dasharray:900;animation:draw 1.8s}
+.spark{position:fixed;z-index:10;width:9px;height:9px;border-radius:50%;pointer-events:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
