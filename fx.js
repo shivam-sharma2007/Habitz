@@ -33,7 +33,7 @@ document.onclick=e=>{const b=e.target.closest("button");
   if(x.fx=="save"){if(dk(now())==dk(today)&&!rolled){S.moods[dk(today)]=draft;save();burst(innerWidth/2,200,MOODS[draft.v][1])}shut();return render()}
   if(x.fx=="shut")return shut();
   if(x.habit)return detail(x.habit);
-  if(x.fx=="share"){const text=`My ${Y} Arena: ${pc(year())} year score, ${stats().best}-day best streak.`;navigator.share?navigator.share({text}).catch(()=>{}):navigator.clipboard?.writeText(text);b.textContent=navigator.share?"Share my recap":"Copied";return}}
+  if(x.fx=="share"){const text=`My ${Y} on Habitz: ${pc(year())} year score, ${stats().best}-day best streak.`;navigator.share?navigator.share({text}).catch(()=>{}):navigator.clipboard?.writeText(text);b.textContent=navigator.share?"Share my recap":"Copied";return}}
  const id=b?.dataset.h,was=id&&has(sel.getMonth(),sel.getDate(),id);baseClick(e);
  if(id&&!was&&has(sel.getMonth(),sel.getDate(),id))burst(e.clientX,e.clientY,INFO[id][1])};
 document.addEventListener("input",e=>{if(e.target.id=="note")draft.note=e.target.value;if(e.target.id=="dial"){draft.v=+e.target.value;moodView();document.getElementById("dial").focus()}});

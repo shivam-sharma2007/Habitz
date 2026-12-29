@@ -13,3 +13,9 @@ body{background:#08090b}.sheet{background:#111216}.list,.card,.it,.week .on{back
 .line{fill:none;stroke:#cdea5a;stroke-width:3;stroke-dasharray:900;animation:draw 1.8s}
 .spark{position:fixed;z-index:10;width:9px;height:9px;border-radius:50%;pointer-events:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.screen{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;padding:24px;text-align:center;background:radial-gradient(circle at 50% 20%,#1d3a5f,#08090b 65%);overflow:auto;transition:opacity .5s}.screen>*{width:100%;max-width:340px}.screen.bye{opacity:0;pointer-events:none}
+.logo{font-size:64px;font-weight:800;letter-spacing:-2px}.logo span{display:inline-block;animation:drop .7s cubic-bezier(.2,1.7,.4,1) backwards}@keyframes drop{from{opacity:0;transform:translateY(-70px) rotate(-30deg) scale(.4)}}
+.pals{display:flex;justify-content:center;gap:12px}.pals .face{width:44px;margin:0}
+.phone{width:210px!important;height:320px;border:6px solid #2b2c34;border-radius:34px;padding:16px 12px;background:#101116;animation:up .5s}.phone p{background:#1d1e25;border-radius:12px;padding:10px;margin:8px 0;font-size:12px;text-align:left;border-left:4px solid var(--k);animation:up .5s backwards}.phone p:nth-of-type(2){animation-delay:.15s}.phone p:nth-of-type(3){animation-delay:.3s}.phone .face{width:90px}
+.morph{width:190px;display:block;margin-top:20px;animation:float 3.5s ease-in-out infinite}.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}@keyframes blink{96%{transform:scaleY(.1)}}
+.dial{display:block;width:100%;touch-action:none;cursor:grab}
