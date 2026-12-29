@@ -74,7 +74,16 @@ nav .mid{flex:0 0 64px;height:64px;margin-top:-40px;border-radius:50%;background
 .block{width:100%;text-align:center;font-size:54px;font-weight:800;color:#ffffff30;background:linear-gradient(#153033,#0c1416);border-top:9px solid #63e03c;border-radius:6px 6px 0 0;height:84px}.p0 .block{height:124px}.p2 .block{height:64px;font-size:44px}
 .rankrow{display:flex;align-items:center;gap:12px;background:#12201f;border-radius:14px;padding:10px 14px;margin-top:8px}.rankrow .ava{width:36px;height:36px;font-size:15px}.rankrow span:nth-of-type(2){flex:1;overflow:hidden;text-overflow:ellipsis}.green{color:#63e03c}
 .tier{display:grid;grid-template-columns:1fr auto;gap:8px;padding:18px;border-radius:22px;background:linear-gradient(120deg,#15161a,color-mix(in srgb,var(--k) 35%,#15161a));margin-bottom:12px}.tier .bar,.tier>.mu{grid-column:1/-1}.tier>svg{width:48px;height:48px}
-</style><style>@media(max-height:750px){.hero{height:150px}.hero svg.lucide{width:70px;height:70px}.screen{gap:10px;padding:16px}.chipsx p{margin:5px 0;padding:8px}.over{padding-top:12px}.over .face,.over .morph{width:110px;margin-top:4px}.over h1{margin:0}.over .tags{margin-top:8px;gap:5px}.over .tags button{padding:5px 10px}.over .dial{max-width:240px}}.over [data-fx=save]{position:sticky;bottom:8px}</style></head><body><div id="cover" style="position:fixed;inset:0;z-index:19;background:#2b96ff"></div><main id="app"></main><nav id="nav" aria-label="Main"></nav><script>
+</style><style>@media(max-height:750px){.hero{height:150px}.hero svg.lucide{width:70px;height:70px}.screen{gap:10px;padding:16px}.chipsx p{margin:5px 0;padding:8px}.over{padding-top:12px}.over .face,.over .morph{width:110px;margin-top:4px}.over h1{margin:0}.over .tags{margin-top:8px;gap:5px}.over .tags button{padding:5px 10px}.over .dial{max-width:240px}}.over [data-fx=save]{position:sticky;bottom:8px}</style><style>.page{position:fixed;inset:0;z-index:18;overflow:auto;padding:16px 16px 40px;background:#090d0b;animation:side .35s}.page>*{max-width:420px;margin-left:auto;margin-right:auto}.page h1{margin-top:10px}
+.gift{position:relative;height:170px;display:grid;place-items:center;overflow:hidden}.gift svg{width:150px;position:relative;animation:float 2s infinite}.rays{position:absolute;width:340px;height:340px;border-radius:50%;background:repeating-conic-gradient(#a64dff33 0 10deg,transparent 0 24deg);animation:spin 18s linear infinite}.lid{animation:lid 2s infinite}@keyframes lid{50%{transform:translateY(-12px) rotate(-4deg)}}
+.daygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.daygrid div{background:#121a16;border-radius:12px;padding:8px;text-align:center;font-size:12px;animation:up .5s backwards}.daygrid div:nth-child(n+5){animation-delay:.15s}.daygrid .got{background:#1f5a1c}.daygrid .now{border:2px solid #63e03c;animation:beat 1.2s infinite}@keyframes beat{50%{transform:scale(1.07)}}.dot{display:block;width:20px;height:20px;margin:6px auto;border-radius:50%;background:#ffc928;box-shadow:inset 0 0 0 4px #e09a12}
+.claim{width:100%;display:block;margin-top:12px;background:linear-gradient(#63e03c,#2c8a1c);font-weight:800;position:relative;overflow:hidden}.claim:not(:disabled):after,.blue:after{content:"";position:absolute;top:0;bottom:0;width:40px;left:-60px;background:#fff5;transform:skewX(-20deg);animation:shine 2.8s infinite}@keyframes shine{40%,100%{left:120%}}.blue{position:relative;overflow:hidden}
+#fire{position:relative;background:none;padding:4px}#fire>svg{animation:flicker 1s infinite alternate;transform-origin:bottom}@keyframes flicker{to{transform:scale(1.15,1.28) rotate(5deg)}}.ping{position:absolute;right:0;top:0;width:10px;height:10px;border-radius:50%;background:#63e03c;animation:beat .9s infinite}
+.fly{position:fixed;top:40vh;z-index:30;width:18px;height:18px;border-radius:50%;background:#ffc928;box-shadow:inset 0 0 0 4px #e09a12;animation:fly2 1.2s ease-out both;pointer-events:none}@keyframes fly2{50%{transform:translate(var(--x),-200px) rotateY(540deg)}to{transform:translate(var(--x),55vh);opacity:0}}
+.ripple{position:fixed;z-index:30;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff6;pointer-events:none;animation:rip .6s forwards}@keyframes rip{to{transform:scale(5);opacity:0}}
+nav .on svg{animation:pop .5s}.bar i{animation:grow .9s}@keyframes grow{from{width:0}}.block{animation:rise2 .7s backwards;transform-origin:bottom}@keyframes rise2{from{transform:scaleY(0)}}.rankrow{animation:side .5s backwards}.it[aria-pressed=true]{animation:flash .8s}@keyframes flash{30%{background:#2f6b45}}
+.who{text-align:center}.halo{display:inline-block;position:relative;padding:12px}.halo:before{content:"";position:absolute;inset:0;border-radius:50%;border:3px dashed #ffc928;animation:spin 14s linear infinite}.halo .face,.who .face{width:90px}.trio{display:flex;gap:8px}.trio .card{flex:1;text-align:center;padding:10px}.num{font-size:24px}
+.pick{padding:6px;background:#17181d}.pick .face{width:40px}.pick.on{background:#fff2!important;outline:2px solid #fff}.ava .face{width:80%;filter:drop-shadow(0 0 3px #000)}.medal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--k);color:#000;font-size:22px;font-weight:800;box-shadow:0 0 20px var(--k);animation:float 3s infinite}</style></head><body><div id="cover" style="position:fixed;inset:0;z-index:19;background:#2b96ff"></div><main id="app"></main><nav id="nav" aria-label="Main"></nav><script>
 const API=""; // paste your Cloudflare Worker URL here
 const AREAS=[["Mind",.2,"#ff9d97",[["walk","20-min walk",7],["med","Meditate",7],["read","Reading",7]]],
 ["Body",.2,"#ffd45c",[["work","Workout",3],["sleep","Good sleep",5],["food","Clean food",5]]],
@@ -273,7 +282,7 @@ const RING=["#e5484d","#7b6fe0","#f5c518"];let how=false;
 const ava=(n,i)=>`<span class="ava" style="--c:${RING[i]||"#2b96ff"}">${esc(n[0].toUpperCase())}</span>`;
 const beforeGame=render;render=()=>{beforeGame();if(T||!S.name)return;const pt=points();
  if(tab=="rank"){const id={w:`${pad(today.getMonth()+1)}-${Math.floor((today.getDate()-1)/7)+1}`,m:pad(today.getMonth()+1),y:String(Y)}[per];
-  const all={...(board||{})};const list=Object.entries(all).filter(([n])=>n!=S.name).map(([n,v])=>[n,v[per]?.[id]||0]);list.push([S.name,pt[per]]);list.sort((a,b)=>b[1]-a[1]);
+  const all={...(board||{})};const list=Object.entries(all).filter(([n])=>n!=S.name).map(([n,v])=>[n,v[per]?.[id]||0]);list.push([S.name,pt[per]+(per=="y"?20*refs():0)]);list.sort((a,b)=>b[1]-a[1]);
   app.innerHTML=`<div class="row"><h1>Leaderboard</h1><button data-g="how">How it works</button></div>${how?'<div class="card">1 point per daily habit.<br>+2 for a perfect day.<br>+1 a day from a 3-day streak, +2 from 7 days.<br><b>Never more than 12 points a day.</b></div>':""}
   <div class="chips">${[["w","Week"],["m","Month"],["y","Year"]].map(([v,l])=>`<button data-per="${v}" class="${v==per?"on":""}">${l}</button>`).join("")}</div>
   <div class="stage">${[1,0,2].map(i=>{const r=list[i];return`<div class="place p${i}">${r?ava(r[0],i)+`<b class="nm">${esc(r[0])}</b><span class="coin">${r[1]} ${r[1]==1?"pt":"pts"}</span>`:'<span class="ava empty">?</span><b class="nm">Open spot</b>'}<div class="block">${i+1}</div></div>`}).join("")}</div>
@@ -288,4 +297,48 @@ document.addEventListener("click",e=>{const x=e.target.closest?.("button")?.data
  else if(x.g=="send"){if(!S.pass){msg="Add your passcode in Profile first.";return render()}const p=points(),m=pad(today.getMonth()+1);
   sync({name:S.name,pass:S.pass,w:[`${m}-${Math.floor((today.getDate()-1)/7)+1}`,p.w],m:[m,p.m],y:[String(Y),p.y]})}});
 render();
+</script><script>S.claims||={};S.pf||={a:3,bio:""};const RF=new URLSearchParams(window.location?.search).get("ref");if(RF&&!S.ref){S.ref=RF;save()}
+const refs=()=>Object.values(board||{}).filter(v=>v.pf?.ref==S.name).length;
+const MILE=[[3,5],[7,10],[30,40],[100,100]];
+const basePoints=points;points=()=>{const t=basePoints(),best=stats().best;for(const[k,v]of Object.entries(S.claims)){const x=new Date(k+"T00:00");if(x.getFullYear()!=Y)continue;t.y+=v;if(x.getMonth()==today.getMonth()){t.m+=v;if(Math.floor((x.getDate()-1)/7)==Math.floor((today.getDate()-1)/7))t.w+=v}}for(const[d,p]of MILE)if(best>=d)t.y+=p;return t};
+const claimRun=()=>{let n=0,x=new Date(S.claims[dk(today)]?today:yday);while(S.claims[dk(x)]){n++;x.setDate(x.getDate()-1)}return n};
+let page=null;
+function rewards(){const done=!!S.claims[dk(today)],run=claimRun(),pos=((done?run-1:run)%7+7)%7,best=stats().best;
+ if(!page){page=document.createElement("div");page.className="page";document.body.append(page)}document.body.classList.add("intro");
+ page.innerHTML=`<div class="row"><button data-x="back">Back</button><b class="coin">${points().y+20*refs()} pts</b></div><h1>Daily Reward</h1><div class="gift"><i class="rays"></i><svg viewBox="0 0 120 100"><rect x="25" y="45" width="70" height="50" rx="6" fill="#7b4dff"/><rect x="54" y="45" width="12" height="50" fill="#ffc928"/><g class="lid"><rect x="18" y="30" width="84" height="18" rx="5" fill="#d94dd0"/><path d="M60 30q-30-28-22-2m22 2q30-28 22-2" fill="none" stroke="#ffc928" stroke-width="6"/></g></svg></div>
+ <div class="daygrid">${[1,1,1,1,1,1,5].map((p,i)=>`<div class="${i<pos||done&&i==pos?"got":i==pos?"now":""}">Day ${i+1}<i class="dot"></i><b>+${p}</b></div>`).join("")}</div><button class="claim" data-x="claim" ${done?"disabled":""}>${done?"Claimed. Come back tomorrow":"Claim +"+(pos==6?5:1)}</button>
+ <div class="card"><b>Refer a friend: +20 points</b><p class="mu">Share your link. You get 20 year points when an invited friend saves their first profile. ${refs()} joined so far.</p><button class="blue" data-x="share">Share my link</button></div>
+ <h2>Streak rewards</h2>${MILE.map(([d,p])=>`<div class="card"><div class="row"><span>${d}-day streak</span><b class="green">${best>=d?"Earned ":""}+${p}</b></div><div class="bar"><i style="width:${Math.min(100,best/d*100)}%"></i></div></div>`).join("")}
+ <h2>How you earn</h2><div class="card">1 point per daily habit<br>+2 for a perfect day<br>+1 a day from a 3-day streak, +2 from 7<br>Habit points stop at 12 a day<br>Daily reward: 1, and 5 on day 7</div>`}
+const leave=()=>{page?.remove();page=null;document.body.classList.remove("intro");render()};
+function coins(){for(let i=0;i<26;i++){const c=document.createElement("i");c.className="fly";c.style.cssText=`left:${40+Math.random()*20}vw;--x:${Math.random()*260-130}px;animation-delay:${i*25}ms`;document.body.append(c);setTimeout(()=>c.remove(),1800)}}
+async function pushProfile(){if(!API||!S.pass)return;await sync({name:S.name,pass:S.pass,profile:{a:S.pf.a,bio:S.pf.bio,ref:S.ref||""}})}
+const baseSync=sync;sync=async b=>{await baseSync(b);const n={};for(const v of Object.values(board||{}))if(v.pf?.ref)n[v.pf.ref]=(n[v.pf.ref]||0)+1;
+ for(const[k,v]of Object.entries(board||{}))if(n[k]&&!v.bonus){v.y||={};v.y[Y]=(v.y[Y]||0)+20*n[k];v.bonus=1}render()};
+const beforeX=render;render=()=>{beforeX();if(T||!S.name)return;
+ if(tab=="today"){const r=app.querySelector?.(".row");if(r?.firstElementChild)r.firstElementChild.outerHTML=`<button id="fire" data-x="open" aria-label="Rewards">${ic("flame","#ff8a5c")}${S.claims[dk(today)]?"":'<i class="ping"></i>'}</button>`}
+ if(tab=="rank")app.querySelectorAll?.(".place,.rankrow").forEach(el=>{const n=el.querySelector(".nm,span:nth-of-type(2)")?.textContent,a=n==S.name?S.pf.a:board?.[n]?.pf?.a,v=el.querySelector(".ava");if(v&&a>=0&&a<5)v.innerHTML=face(a)});
+ if(tab=="me"){const s=stats(),y=points().y+20*refs();
+  app.innerHTML=`<h1>Profile</h1><div class="who"><span class="halo">${face(S.pf.a)}</span><h1>${esc(S.name)}</h1><div class="mu">${esc(S.pf.bio||"Add a line about yourself")}</div></div>
+  <div class="trio">${[["Points",y],["Best streak",s.best],["Level",s.lv]].map(([l,v])=>`<div class="card"><b class="num">${v}</b><div class="mu">${l}</div></div>`).join("")}</div>
+  <h2>Choose your character</h2><div class="row">${[0,1,2,3,4].map(i=>`<button class="pick ${i==S.pf.a?"on":""}" data-av="${i}" aria-label="Character ${i+1}">${face(i)}</button>`).join("")}</div>
+  <input id="bio" maxlength="60" aria-label="Bio" placeholder="Your bio" value="${esc(S.pf.bio)}"><input id="pass" type="password" aria-label="Passcode" placeholder="Leaderboard passcode" value="${esc(S.pass)}"><button class="blue" data-x="saveme">Save profile</button><p role="status">${msg}</p>
+  <h2>Leagues</h2>${TIERS.map(([n,a,c],i)=>`<div class="tier" style="--k:${c};opacity:${y>=a?1:.5}"><div><b>${n}</b><div class="mu">${y>=a?"Unlocked":a-y+" points to go"}</div></div><span class="medal">${i+1}</span><div class="bar"><i style="width:${a?Math.min(100,y/a*100):100}%"></i></div></div>`).join("")}
+  <button id="tour" class="blue">Replay the tour</button><button id="out" class="blue">Change nickname</button>`}
+ app.querySelectorAll?.(".num,.coin").forEach(el=>{const m=el.textContent.match(/^(\d+)(.*)/);if(!m||tab==seen)return;let i=0;const f=()=>{el.textContent=Math.round(m[1]*++i/30)+m[2];if(i<30)requestAnimationFrame(f)};requestAnimationFrame(f)});
+ seen=tab;window.lucide?.createIcons()};
+let seen="";
+document.addEventListener("click",e=>{const b=e.target.closest?.("button");if(!b)return;
+ const r=b.getBoundingClientRect?.();if(r){const w=document.createElement("i");w.className="ripple";w.style.cssText=`left:${e.clientX}px;top:${e.clientY}px`;document.body.append(w);setTimeout(()=>w.remove(),600)}
+ const x=b.dataset.x;if(b.dataset.av){S.pf.a=+b.dataset.av;save();render()}
+ else if(x=="open")rewards();else if(x=="back")leave();
+ else if(x=="claim"){if(!rolled&&dk(now())==dk(today)&&!S.claims[dk(today)]){S.claims[dk(today)]=claimRun()%7==6?5:1;save();coins();rewards()}}
+ else if(x=="share"){const url=location.origin+location.pathname+"?ref="+encodeURIComponent(S.name),text="Join me on Habitz. Ask me for your passcode.";navigator.share?navigator.share({text,url}).catch(()=>{}):navigator.clipboard?.writeText(text+" "+url).then(()=>b.textContent="Link copied")}
+ else if(x=="saveme"){S.pf.bio=document.getElementById("bio").value.trim();S.pass=document.getElementById("pass").value;save();msg="Saved on this phone.";render();pushProfile()}});
+let phase=-1;
+function breath(up){try{const n=AC.currentTime,buf=AC.createBuffer(1,AC.sampleRate*4,AC.sampleRate),d=buf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+ const s=AC.createBufferSource(),f=AC.createBiquadFilter(),g=AC.createGain();s.buffer=buf;f.type="bandpass";f.Q.value=1.4;f.frequency.setValueAtTime(up?250:900,n);f.frequency.exponentialRampToValueAtTime(up?1100:200,n+3.8);
+ g.gain.setValueAtTime(.001,n);g.gain.exponentialRampToValueAtTime(.45,n+(up?3:.6));g.gain.exponentialRampToValueAtTime(.001,n+3.9);s.connect(f).connect(g).connect(AC.destination);s.start(n);s.stop(n+4)}catch{}}
+setInterval(()=>{if(!T){phase=-1;return}const q=Math.floor((mins*60-(T.end-Date.now())/1000)/4);if(q!=phase){phase=q;if(q%2==0)breath(q%4==0)}},100);
+render();pushProfile();
 </script></body></html>
