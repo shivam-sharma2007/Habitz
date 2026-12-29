@@ -22,7 +22,7 @@ nav button{flex:1;background:none;padding:4px;font-size:11px;color:#777884;displ
 nav .mid{flex:0 0 64px;height:64px;margin-top:-40px;border-radius:50%;background:#2b96ff;color:#fff;justify-content:center;border:6px solid #1b1c22}
 .orb{width:210px;height:210px;border-radius:50%;margin:40px auto;display:grid;place-content:center;text-align:center;background:radial-gradient(circle,#4f7dff,#2a2f6e 70%);box-shadow:0 0 70px #4f7dff77}.live{animation:breathe 10s ease-in-out infinite}@keyframes breathe{0%,100%{transform:scale(.75)}40%{transform:scale(1.15)}}
 @media(prefers-reduced-motion:reduce){.live,.bird{animation:none}}
-</style><link rel="stylesheet" href="fx.css"></head><body><main id="app"></main><nav id="nav" aria-label="Main"></nav><script>
+</style><link rel="stylesheet" href="fx.css"></head><body><div id="cover" style="position:fixed;inset:0;z-index:19;background:#2b96ff"></div><main id="app"></main><nav id="nav" aria-label="Main"></nav><script>
 const API=""; // paste your Cloudflare Worker URL here
 const AREAS=[["Mind",.2,"#ff9d97",[["walk","20-min walk",7],["med","Meditate",7],["read","Reading",7]]],
 ["Body",.2,"#ffd45c",[["work","Workout",3],["sleep","Good sleep",5],["food","Clean food",5]]],
@@ -66,7 +66,7 @@ const canEdit=()=>!rolled&&dk(now())==dk(today)&&(dk(sel)==dk(today)||dk(sel)==d
 function render(){
  nav.hidden=!S.name||!!T;const m=sel.getMonth(),d=sel.getDate(),st=stats(),sc=score(m),wk=Math.floor((d-1)/7),[a,z]=weeks(m)[wk];let h="";
  if(!S.name){h=`${scene()}<h1>Make this year count</h1><p class="mu" style="text-align:center">Tick your habits, meditate, and climb the ranks with your friends.</p><div class="card"><input id="ln" aria-label="Nickname" placeholder="Your nickname" maxlength="20"><input id="lp" type="password" aria-label="Leaderboard passcode" placeholder="Leaderboard passcode (optional)"><button class="blue" id="login">Start my journey</button><p role="status">${msg}</p></div><p class="mu">You can edit today and yesterday only. Future days stay locked.</p>`}
- else if(T){h=`<h1>Breathe</h1><div class="orb live"><div class="big" id="clock"></div><div>In 4s, out 6s</div></div><p style="text-align:center">Stay on this screen. Leaving for more than 20 seconds ends the session.</p><button class="blue" id="stop">End without saving</button>`}
+ else if(T){h=`<h1>Breathe</h1><div class="orb live"><div class="big" id="clock"></div></div><p style="text-align:center">Stay on this screen. Leaving for more than 20 seconds ends the session.</p><button class="blue" id="stop">End without saving</button>`}
  else if(tab=="today"){const e=canEdit();
   h=`<div class="row">${ic("flame","#ff8a5c")}<h1>${dk(sel)==dk(today)?"Today":sel.toDateString().slice(0,10)}</h1><b>${st.streak}</b></div><div class="week">${[-5,-4,-3,-2,-1,0,1].map(i=>{const x=new Date(Y,today.getMonth(),today.getDate()+i);return`<button data-day="${i}" class="${dk(x)==dk(sel)?"on":""}" ${i>0||x<start?"disabled":""}>${x.toDateString().slice(0,2).toUpperCase()}<br><b>${x.getDate()}</b></button>`}).join("")}</div>${scene()}
   <div class="sheet"><p style="text-align:center"><b>${LINES[today.getDate()%7]}</b><br><span class="mu">${Y<2027?"Practice mode until 1 January. ":""}${daily(dk(sel))} of 8 daily habits done</span></p><div class="bar"><i style="width:${daily(dk(sel))*12.5}%"></i></div>
