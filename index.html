@@ -83,8 +83,22 @@ nav .mid{flex:0 0 64px;height:64px;margin-top:-40px;border-radius:50%;background
 .ripple{position:fixed;z-index:30;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff6;pointer-events:none;animation:rip .6s forwards}@keyframes rip{to{transform:scale(5);opacity:0}}
 nav .on svg{animation:pop .5s}.bar i{animation:grow .9s}@keyframes grow{from{width:0}}.block{animation:rise2 .7s backwards;transform-origin:bottom}@keyframes rise2{from{transform:scaleY(0)}}.rankrow{animation:side .5s backwards}.it[aria-pressed=true]{animation:flash .8s}@keyframes flash{30%{background:#2f6b45}}
 .who{text-align:center}.halo{display:inline-block;position:relative;padding:12px}.halo:before{content:"";position:absolute;inset:0;border-radius:50%;border:3px dashed #ffc928;animation:spin 14s linear infinite}.halo .face,.who .face{width:90px}.trio{display:flex;gap:8px}.trio .card{flex:1;text-align:center;padding:10px}.num{font-size:24px}
-.pick{padding:6px;background:#17181d}.pick .face{width:40px}.pick.on{background:#fff2!important;outline:2px solid #fff}.ava .face{width:80%;filter:drop-shadow(0 0 3px #000)}.medal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--k);color:#000;font-size:22px;font-weight:800;box-shadow:0 0 20px var(--k);animation:float 3s infinite}</style></head><body><div id="cover" style="position:fixed;inset:0;z-index:19;background:#2b96ff"></div><main id="app"></main><nav id="nav" aria-label="Main"></nav><script>
-const API=""; // paste your Cloudflare Worker URL here
+.pick{padding:6px;background:#17181d}.pick .face{width:40px}.pick.on{background:#fff2!important;outline:2px solid #fff}.ava .face{width:80%;filter:drop-shadow(0 0 3px #000)}.medal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--k);color:#000;font-size:22px;font-weight:800;box-shadow:0 0 20px var(--k);animation:float 3s infinite}</style><style>.picks{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.picks .on{outline:2px solid #fff}.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.pav{display:grid;place-items:center;position:relative;width:64px;height:64px;margin:0 auto 6px;border-radius:50%;background:linear-gradient(135deg,#7b4dff,#2b96ff);overflow:hidden}.pav img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.qr{display:block;width:240px;margin:20px auto;border-radius:16px}.danger{background:#c23b4a}[data-h],[data-mine]{touch-action:pan-y;user-select:none}</style><style>body{background:#07080d}body:before,body:after{content:"";position:fixed;z-index:-1;width:380px;height:380px;border-radius:50%;filter:blur(90px);opacity:.55;animation:roam 14s ease-in-out infinite alternate;pointer-events:none}body:before{background:#ff7a2f;top:-120px;right:-140px}body:after{background:#3b5bff;bottom:-80px;left:-160px;animation-delay:-7s}@keyframes roam{to{transform:translate(60px,110px) scale(1.25)}}
+.sheet{background:none}.card,.list,.tile,.moodcard,.daygrid div,.rankrow,.tier,.chips .on,.week .on,.picks button,.shelf button{background:linear-gradient(145deg,#ffffff24,#ffffff08)!important;border:1px solid #ffffff26;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 1px 0 #ffffff30,0 10px 30px #0006}.it{background:transparent}.list .it+.it:before{background:#ffffff1c}nav{background:#ffffff14;border:1px solid #ffffff26;backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}.page,.screen:not(.brand){background:radial-gradient(circle at 90% 0,#ff7a2f66,transparent 50%),radial-gradient(circle at 0 100%,#3b5bff66,transparent 55%),#07080d}
+main{touch-action:pan-y;min-height:100vh}.fromR{animation:fr .35s cubic-bezier(.2,.8,.2,1)}.fromL{animation:fl .35s cubic-bezier(.2,.8,.2,1)}@keyframes fr{from{opacity:0;transform:translateX(70%)}}@keyframes fl{from{opacity:0;transform:translateX(-70%)}}.it{transition:transform .25s}
+.orb,.hero:before{background:radial-gradient(ellipse 60% 22% at 50% 62%,#9ff5e4,transparent 70%),radial-gradient(ellipse 90% 40% at 50% 55%,#ff8a1f 30%,transparent 75%),linear-gradient(#0a1030,#3d6bff 30%,#dbe6ff 42%,#c2410c 66%,#0a0a18 92%)!important;background-size:100% 100%,140% 100%,100% 100%!important;box-shadow:0 0 70px #3d6bff66,inset 0 0 40px #000c!important;animation:orb 5s ease-in-out infinite alternate}@keyframes orb{to{background-position:0 8px,100% 0,0 0;transform:scale(1.04);box-shadow:0 0 90px #ff8a1f88,inset 0 0 30px #000a}}
+.orb{width:250px;height:250px;position:relative;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer;transition:scale 1.2s}.orb:after{content:"";position:absolute;inset:8px;border-radius:50%;background:repeating-conic-gradient(#fffc 0 .6deg,transparent 0 5deg);-webkit-mask:radial-gradient(closest-side,transparent 86%,#000 87%);mask:radial-gradient(closest-side,transparent 86%,#000 87%);animation:spin 40s linear infinite}.orb.hold{scale:1.14}
+.hero:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%}.hero>svg,.hero>.face{position:relative}.hero svg.lucide{width:74px;height:74px;color:#fff;filter:drop-shadow(0 4px 10px #000)}
+.screen h1{font-size:34px;line-height:1.1;background:linear-gradient(90deg,#fff,#ffb36b,#8fa8ff,#fff);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up .6s backwards,hue 5s linear infinite}@keyframes hue{to{background-position:300%}}.chipsx p{background:linear-gradient(145deg,#ffffff30,#ffffff0a)!important;backdrop-filter:blur(14px);animation:flip .8s backwards cubic-bezier(.2,1.4,.4,1)!important}@keyframes flip{from{opacity:0;transform:perspective(500px) rotateX(-90deg) translateY(40px)}}
+</style><style>@media(max-height:750px){.hero:before{width:140px;height:140px}}</style><style>.glow{position:relative;height:210px;margin:0 -16px;display:grid;place-items:center;overflow:hidden}.glow:before{content:"";position:absolute;width:620px;height:620px;left:-60px;top:40px;border-radius:50%;box-shadow:inset 18px 18px 50px var(--g),0 0 2px var(--g);animation:sway 9s ease-in-out infinite alternate}@keyframes sway{to{transform:translate(-50px,14px)}}
+.gring{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--g) var(--p),#ffffff1c 0);-webkit-mask:none;position:relative;box-shadow:0 0 var(--b) var(--g)}.gring:before{content:"";position:absolute;inset:5px;border-radius:50%;background:#0b0d14d9}.gring div{position:relative;text-align:center}.gring b{font-size:34px;display:block}
+.sheet>.list:first-of-type{display:none}.cat{position:relative;overflow:hidden;margin-top:12px;border-radius:26px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:linear-gradient(0deg,color-mix(in srgb,var(--c) 45%,transparent) var(--f),transparent calc(var(--f) + 12%)),linear-gradient(140deg,color-mix(in srgb,var(--c) 30%,#ffffff10),#ffffff08 65%);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 1px 0 #ffffff40,0 12px 30px #0007;animation:up .5s backwards}.cat.full{box-shadow:0 0 30px var(--c)}.cat>svg.lucide{position:absolute;right:-14px;top:-12px;width:110px;height:110px;opacity:.13;pointer-events:none}.cat .it+.it{border-top:1px solid #ffffff1c}
+.face{animation:idle 6s ease-in-out infinite;overflow:visible;filter:drop-shadow(0 6px 10px #0008);cursor:pointer}@keyframes idle{0%,100%{transform:rotate(0)}30%{transform:rotate(-5deg) scale(1.03)}65%{transform:rotate(4deg)}}.pupils,.morph g{animation:look 7s ease-in-out infinite}@keyframes look{0%,18%,100%{translate:0}25%,40%{translate:-5px 0}50%,62%{translate:5px -2px}75%,85%{translate:0 3px}}.lids{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}.face.joy{animation:joy .8s}@keyframes joy{30%{transform:translateY(-12px) scale(1.2,.85)}60%{transform:rotate(360deg) scale(1.1)}}.morph{filter:drop-shadow(0 0 25px var(--k))}
+.stack{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:12px}.stack>*{flex:0 0 82%;scroll-snap-align:start}.lg{display:flex;align-items:center;gap:12px;padding:12px;border-radius:20px;border:1px solid color-mix(in srgb,var(--k) 60%,transparent);background:linear-gradient(120deg,color-mix(in srgb,var(--k) 35%,#ffffff0a),#ffffff08)}.lg .medal{width:38px;height:38px;font-size:17px;flex:none}
+.shoptile{width:100%;display:flex;align-items:center;gap:12px;margin-top:12px;text-align:left;border-radius:22px;background:linear-gradient(120deg,#7b4dff99,#ff7a2f66);border:1px solid #ffffff40;padding:14px}.shoptile span:first-child{flex:1}.shoptile .pav{width:42px;height:42px;margin:0 0 0 -22px;border:2px solid #fff8;animation:float 3s infinite}
+details{margin-top:12px;border-radius:20px;background:#ffffff0d;border:1px solid #ffffff20;padding:12px 16px}summary{cursor:pointer}.links{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:26px}.links button{background:none;font-size:12px;color:#aaa;text-decoration:underline;padding:6px}.head{display:flex;gap:14px;align-items:center;margin-bottom:12px}.head .face,.head .pav{width:72px;height:72px;margin:0}
+</style><style>.bav{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block}.head>.bav{width:72px;height:72px;flex:none;border:2px solid #fff6}.ava .bav,.ava .pav{width:100%;height:100%;margin:0}</style></head><body><script src="config.js"></script><script>try{const b=new Date()<new Date(2027,0,1)?"test4":"2027";if(localStorage.habitzBuild!=b){localStorage.removeItem("arena3");localStorage.habitzBuild=b}}catch{}</script><div id="cover" style="position:fixed;inset:0;z-index:19;background:#2b96ff"></div><main id="app"></main><nav id="nav" aria-label="Main"></nav><script>
+const API=window.HABITZ_API||""; // paste your Cloudflare Worker URL here
 const AREAS=[["Mind",.2,"#ff9d97",[["walk","20-min walk",7],["med","Meditate",7],["read","Reading",7]]],
 ["Body",.2,"#ffd45c",[["work","Workout",3],["sleep","Good sleep",5],["food","Clean food",5]]],
 ["Career",.5,"#6fe3a5",[["depth","Depth work",5],["breadth","Breadth skill",2]]],
@@ -99,8 +113,8 @@ const save=()=>{try{localStorage.arena3=JSON.stringify(S)}catch{}};save();
 const has=(m,d,h)=>S.D[key(m,d)]?.[h]?1:0,monthAI=m=>[...Array(len(m))].some((_,i)=>has(m,i+1,"ai"))?1:0;
 let sel=today,tab="today",when="All",board=null,msg="",T=null,mins=5;
 const daily=k=>Object.entries(S.D[k]||{}).filter(([h,v])=>v&&h!="ai").length;
-function stats(){let ticks=0,best=0,run=0,perfect=0;for(let x=new Date(start);x<=end;x.setDate(x.getDate()+1)){const c=daily(dk(x));ticks+=c;run=c?run+1:0;best=Math.max(best,run);if(c==8)perfect++}
- let streak=0,x=new Date(daily(dk(today))?today:yday);while(daily(dk(x))){streak++;x.setDate(x.getDate()-1)}
+function stats(){let ticks=0,best=0,run=0,perfect=0;for(let x=new Date(start);x<=end;x.setDate(x.getDate()+1)){const c=daily(dk(x));ticks+=c;run=c?run+1:S.frozen?.[dk(x)]?run:0;best=Math.max(best,run);if(c==8)perfect++}
+ let streak=0,x=new Date(daily(dk(today))?today:yday);while(x>=start&&(daily(dk(x))||S.frozen?.[dk(x)])){if(daily(dk(x)))streak++;x.setDate(x.getDate()-1)}
  const xp=ticks*10+S.min*2;return{ticks,best,perfect,streak,xp,lv:Math.floor(Math.sqrt(xp/50))+1}}
 const INFO={walk:["footprints","#4fd1a5","Morning","20 minutes outside"],med:["brain","#8f8cff","Morning","Finish a timed session"],read:["book-open","#ff5c8a","Evening","A few honest pages"],work:["dumbbell","#ff8a5c","Morning","3 days a week"],sleep:["moon","#6aa8ff","Evening","5 nights a week"],food:["apple","#8bd450","Afternoon","5 days a week"],depth:["target","#ffc83d","Afternoon","Your main work"],breadth:["rocket","#3dd6ff","Evening","A new skill"],ai:["sparkles","#d98cff","Afternoon","Once a month"]};
 const LINES=["Small ticks. Big year.","Show up today, even for five minutes.","Your future self is watching this day.","Missed yesterday? Fix today.","Quiet work still counts.","One habit starts the chain.","Consistency beats intensity."];
@@ -123,7 +137,7 @@ const pc=v=>Math.round(v*100)+"%";
 const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt()};`);
 const ic=(n,c)=>`<i data-lucide="${n}" ${c?`style="--k:${c}"`:""}></i>`;
 const scene=()=>{const h=now().getHours(),sun=h>5&&h<18;return`<svg class="scene" viewBox="0 0 400 150" aria-hidden="true"><circle cx="320" cy="42" r="20" fill="${sun?"#ffc978":"#dfe3ff"}"/><path d="M0 110Q60 40 130 85T260 70T400 80V150H0Z" fill="#2a2b34"/><path class="bird" d="M150 45q10-10 18 2q8-14 20-10M215 25q6-6 11 1q5-8 12-6" fill="none" stroke="#ffd9a0" stroke-width="3" stroke-linecap="round"/><path d="M0 130Q110 85 220 120T400 112V150H0Z" fill="#23242b"/>${[[50,108],[300,104],[355,115]].map(([x,y])=>`<path d="M${x} ${y}v18" stroke="#1d6b60" stroke-width="3"/><ellipse cx="${x}" cy="${y-6}" rx="13" ry="18" fill="#2f9e89"/>`).join("")}</svg>`};
-const canEdit=()=>!rolled&&dk(now())==dk(today)&&(dk(sel)==dk(today)||dk(sel)==dk(yday));
+let canEdit=()=>!rolled&&dk(now())==dk(today)&&(dk(sel)==dk(today)||dk(sel)==dk(yday));
 function render(){
  nav.hidden=!S.name||!!T;const m=sel.getMonth(),d=sel.getDate(),st=stats(),sc=score(m),wk=Math.floor((d-1)/7),[a,z]=weeks(m)[wk];let h="";
  if(!S.name){h=`${scene()}<h1>Make this year count</h1><p class="mu" style="text-align:center">Tick your habits, meditate, and climb the ranks with your friends.</p><div class="card"><input id="ln" aria-label="Nickname" placeholder="Your nickname" maxlength="20"><input id="lp" type="password" aria-label="Leaderboard passcode" placeholder="Leaderboard passcode (optional)"><button class="blue" id="login">Start my journey</button><p role="status">${msg}</p></div><p class="mu">You can edit today and yesterday only. Future days stay locked.</p>`}
@@ -143,7 +157,7 @@ function render(){
   <h2>Badges</h2><div class="list">${[["7-day streak",st.best>=7],["30-day streak",st.best>=30],["Perfect day",st.perfect],["100 ticks",st.ticks>=100],["300 mindful minutes",S.min>=300]].map(([l,u])=>`<div class="it">${ic(u?"award":"lock",u?"#ffc83d":"#666773")}<span>${l}</span></div>`).join("")}</div>`}
  else if(tab=="rank"){const id={w:`${pad(today.getMonth()+1)}-${Math.floor((today.getDate()-1)/7)+1}`,m:pad(today.getMonth()+1),y:String(Y)};
   h=`<h1>Leaderboard</h1>`+[["w","This week"],["m","This month"],["y","This year"]].map(([p,l])=>{const r=Object.entries(board||{}).map(([n,v])=>[n,v[p]?.[id[p]]||0]).sort((x,y)=>y[1]-x[1]);return`<h2>${l}</h2><div class="list">${r.map(([n,v],i)=>`<div class="it">${i<3?ic(i?"medal":"crown",["#ffc83d","#cfd3e0","#d99a6c"][i]):`<b>${i+1}</b>`}<span>${esc(n)}</span><b>${v}%</b></div>`).join("")||'<div class="it">No scores yet</div>'}</div>`}).join("")+`<button class="blue" id="send">Send my score</button><p role="status">${msg}</p>`}
- else h=`<h1>Profile</h1><div class="card" style="text-align:center">${ic("circle-user-round","#2b96ff")}<div class="big">${esc(S.name)}</div>Level ${st.lv}, ${st.xp} XP<div class="bar"><i style="width:${(st.xp-50*(st.lv-1)**2)/(50*(2*st.lv-1))*100}%"></i></div></div><input id="pass" type="password" aria-label="Passcode" placeholder="Leaderboard passcode" value="${esc(S.pass)}"><button class="blue" id="out">Change nickname</button>`;
+ else h=`<h1>Profile</h1><div class="card" style="text-align:center">${ic("circle-user-round","#2b96ff")}<div class="big">${esc(S.name)}</div>Level ${st.lv}, ${st.xp} XP<div class="bar"><i style="width:${(st.xp-50*(st.lv-1)**2)/(50*(2*st.lv-1))*100}%"></i></div></div><input id="pass" type="password" aria-label="Passcode" placeholder="Leaderboard passcode" value="${esc(S.pass)}"><button class="blue" id="out">Log out</button>`;
  app.innerHTML=h;
  nav.innerHTML=[["today","Today","house"],["stats","Stats","chart-column"],["med","","brain"],["rank","Ranks","trophy"],["me","Profile","user"]].map(([t,l,i])=>`<button data-t="${t}" aria-label="${l||"Meditate"}" class="${t=="med"?"mid":t==tab?"on":""}">${ic(i)}${l}</button>`).join("");
  window.lucide?.createIcons()}
@@ -151,9 +165,9 @@ let AC;
 function chime(){try{const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=528;g.gain.setValueAtTime(.2,AC.currentTime);g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+3);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+3)}catch{}}
 function stop(text){clearInterval(T.id);T.lock?.release();T=null;msg=text;render()}
 async function begin(){if(rolled||dk(now())!=dk(today)){msg="Reload the app and check your device clock.";return render()}
- try{AC||=new AudioContext();AC.resume()}catch{}chime();T={end:Date.now()+mins*6e4,hid:0};render();
+ try{AC||=new AudioContext();AC.resume()}catch{}chime();T={end:Date.now()+mins*6e4,hid:0,p0:performance.now()};render();
  const tick=()=>{const left=Math.max(0,Math.ceil((T.end-Date.now())/1000));const c=document.getElementById("clock");if(c)c.textContent=`${Math.floor(left/60)}:${pad(left%60)}`;
-  if(!left&&!document.hidden){if(dk(now())!=dk(today))return location.reload();(S.D[dk(today)]||={}).med=true;S.min+=mins;save();chime();sel=today;stop("Session complete. Meditate is ticked.")}};
+  if(!left&&!document.hidden){if(dk(now())!=dk(today))return location.reload();if(performance.now()-T.p0<mins*6e4-5e3)return stop("Clock changed. Session not saved.");(S.D[dk(today)]||={}).med=true;S.min+=mins;save();chime();sel=today;stop("Session complete. Meditate is ticked.")}};
  T.id=setInterval(tick,500);tick();try{T.lock=await navigator.wakeLock.request("screen")}catch{}}
 document.addEventListener("visibilitychange",()=>{if(document.hidden){if(T)T.hid=Date.now()}else if(T&&T.hid&&Date.now()-T.hid>2e4)stop("Session ended because you left the screen.");else if(!T&&dk(now())!=dk(today))location.reload()});
 async function sync(body){if(!API)return;try{const r=await fetch(API,body&&{method:"POST",body:JSON.stringify(body)}),j=await r.json();if(!r.ok)throw Error(j.error);board=j;msg=body?"Score sent.":""}catch(e){msg="Couldn’t reach the leaderboard: "+esc(e.message)}render()}
@@ -163,7 +177,7 @@ document.onclick=e=>{const b=e.target.closest("button");if(!b)return;const x=b.d
  else if(x.day)sel=new Date(Y,today.getMonth(),today.getDate()+ +x.day);
  else if(x.w)when=x.w;else if(x.min)mins=+x.min;
  else if(b.id=="go")return begin();else if(b.id=="stop")return stop("Session not saved.");
- else if(b.id=="out"){S.name="";save()}
+ else if(b.id=="out"){localStorage.removeItem("arena3");return location.reload()}
  else if(x.h){const id=x.h;
   if(!canEdit())msg="This day is locked.";
   else if(id=="med"){if(has(m,d,id))msg="Already earned.";else if(dk(sel)==dk(today))tab="med";else msg="Meditation only counts on the day you do it."}
@@ -239,10 +253,10 @@ const screen=document.createElement("div");screen.className="screen";let n=0;
 const ART=["circle-check-big","brain","smile","trophy"],HUE=["#1f7a63","#4b45b5","#a3541c","#8a2f6b"];
 function slide(){const[t,p,v]=SLIDES[n];screen.style.setProperty("--k",HUE[n]);screen.innerHTML=`<div class="bars">${SLIDES.map((_,i)=>`<i class="${i<=n?"f":""}"></i>`).join("")}</div><div class="hero"><em></em><em></em><em></em>${v.map?`<i data-lucide="${ART[n]}"></i>`:face(v)}</div><h1>${t}</h1><p>${p}</p><div class="chipsx">${v.map?v.map(([a,c],i)=>`<p style="--c:${c};animation-delay:${.3+i*.18}s">${a}</p>`).join(""):""}</div><button class="white" data-i="next">${n<3?"Next":"Let’s begin"}</button><button data-i="skip" style="background:none">Skip</button>`;window.lucide?.createIcons()}
 let tx=0;screen.ontouchstart=e=>tx=e.touches[0].clientX;screen.ontouchend=e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>60&&screen.querySelector(".hero")){n=Math.max(0,Math.min(3,n+(dx<0?1:-1)));slide()}};
-function ask(){screen.innerHTML=`<div class="pals">${[0,2,4].map(face).join("")}</div><h1>What should we call you?</h1><input id="who" aria-label="Your name" placeholder="Your name" maxlength="20"><input id="code" type="password" aria-label="Passcode" placeholder="Leaderboard passcode (optional)"><div class="mu">To join the leaderboard, use the nickname and passcode your organiser gave you.</div><button class="blue" data-i="done">Enter Habitz</button>`}
+function ask(){screen.innerHTML=`<div class="pals">${[0,2,4].map(face).join("")}</div><h1>What should we call you?</h1><input id="who" aria-label="Your name" placeholder="Your name" maxlength="20"><input id="code" type="password" aria-label="Passcode" placeholder="Choose a 6-digit PIN" inputmode="numeric" maxlength="6"><input id="inv0" aria-label="Invite code" placeholder="Invite code from your friend"><div class="mu" id="err" role="alert"></div><button class="blue" data-i="done">Enter Habitz</button>`}
 const close=()=>{document.body.classList?.remove("intro");screen.classList.add("bye");setTimeout(()=>screen.remove(),500)};
 screen.onclick=e=>{const i=e.target.closest("button")?.dataset.i;if(i=="next"){++n<SLIDES.length?slide():ask()}else if(i=="skip")ask();
- else if(i=="done"){const name=document.getElementById("who").value.trim();if(!name)return document.getElementById("who").focus();S.name=name;S.pass=document.getElementById("code").value;save();render();close()}};
+ else if(i=="done"){const name=document.getElementById("who").value.trim();if(!name)return document.getElementById("who").focus();const pin=document.getElementById("code").value;if(!/^[A-Za-z0-9 _-]{2,20}$/.test(name)||!/^\d{6}$/.test(pin))return document.getElementById("err").textContent="Use a simple nickname and a 6-digit PIN.";S.name=name;S.pass=pin;S.invite=document.getElementById("inv0").value.trim();save();render();close();setTimeout(()=>cloud(true),600)}};
 function splash(){document.body.classList?.add("intro");screen.className="screen brand";screen.innerHTML=`<b class="wipe"></b><b class="wipe w2"></b><svg class="swirl" viewBox="0 0 100 100"><path d="M20 62Q48 100 88 74M46 30Q70 46 72 68"/></svg><div class="lockup" aria-label="Habitz"><div class="mark"><i class="drop"></i><svg viewBox="0 0 64 64"><path d="M17 34l10 10 20-22"/></svg></div><div class="word">${[..."habitz"].map((c,i)=>`<span style="animation-delay:${2.5+i*.09}s">${c}</span>`).join("")}</div></div>`;document.body.append(screen);
  let gone=0;const go=()=>{if(gone++)return;if(S.name)close();else{screen.className="screen";slide()}};screen.addEventListener?.("pointerup",go,{once:true});Promise.resolve(document.fonts?.ready).then(()=>setTimeout(go,4300))}
 document.addEventListener("click",e=>{if(e.target.closest?.("#tour")){n=0;document.body.classList.add("intro");screen.className="screen";document.body.append(screen);slide()}});
@@ -275,7 +289,7 @@ const beforeZen=render;render=()=>{beforeZen();if(!T)return;app.className="";
  if(!looping){looping=1;requestAnimationFrame(draw)}};
 splash();
 </script><script>function points(){const t={w:0,m:0,y:0,streak:0};const wk=x=>x.getMonth()+"-"+Math.floor((x.getDate()-1)/7);
- for(let x=new Date(start);x<=today;x.setDate(x.getDate()+1)){const c=daily(dk(x));if(!c){if(dk(x)!=dk(today))t.streak=0;continue}t.streak++;
+ for(let x=new Date(start);x<=today;x.setDate(x.getDate()+1)){const c=daily(dk(x));if(!c){if(dk(x)!=dk(today)&&!S.frozen?.[dk(x)])t.streak=0;continue}t.streak++;
   const p=Math.min(12,c+(c==8?2:0)+(t.streak>=7?2:t.streak>=3?1:0));t.y+=p;if(x.getMonth()==today.getMonth())t.m+=p;if(wk(x)==wk(today))t.w+=p}return t}
 const TIERS=[["Bronze",0,"#e08a52"],["Silver",300,"#cfd6e4"],["Gold",1000,"#ffc928"],["Diamond",2500,"#5fe0ff"]];
 const RING=["#e5484d","#7b6fe0","#f5c518"];let how=false;
@@ -287,7 +301,7 @@ const beforeGame=render;render=()=>{beforeGame();if(T||!S.name)return;const pt=p
   <div class="chips">${[["w","Week"],["m","Month"],["y","Year"]].map(([v,l])=>`<button data-per="${v}" class="${v==per?"on":""}">${l}</button>`).join("")}</div>
   <div class="stage">${[1,0,2].map(i=>{const r=list[i];return`<div class="place p${i}">${r?ava(r[0],i)+`<b class="nm">${esc(r[0])}</b><span class="coin">${r[1]} ${r[1]==1?"pt":"pts"}</span>`:'<span class="ava empty">?</span><b class="nm">Open spot</b>'}<div class="block">${i+1}</div></div>`}).join("")}</div>
   ${list.slice(3).map(([n,v],i)=>`<div class="rankrow"><b>${pad(i+4)}</b>${ava(n,3)}<span>${esc(n)}</span><b class="green">${v} pts</b></div>`).join("")}
-  ${Y<2027?'<p class="mu">Practice mode: these are your own points. Friends appear from 1 January.</p>':'<button class="blue" data-g="send">Send my points</button>'}<p role="status">${msg}</p>`}
+  <p class="mu">Scores update automatically.${Y<2027?" Test accounts reset on 1 January.":""}</p><p role="status">${msg}</p>`}
  if(tab=="me"){let i=TIERS.findLastIndex(t=>pt.y>=t[1]);const[n,a,c]=TIERS[i],nx=TIERS[i+1];
   app.insertAdjacentHTML("afterbegin",`<div class="tier" style="--k:${c}"><div><b>${n} league</b><div class="mu">${pt.y} ${pt.y==1?"point":"points"} this year</div></div><i data-lucide="medal"></i><div class="bar"><i style="width:${nx?(pt.y-a)/(nx[1]-a)*100:100}%"></i></div><div class="mu">${nx?`${nx[1]-pt.y} more to ${nx[0]}`:"Top league"}</div></div>`)}
  window.lucide?.createIcons()};
@@ -298,7 +312,7 @@ document.addEventListener("click",e=>{const x=e.target.closest?.("button")?.data
   sync({name:S.name,pass:S.pass,w:[`${m}-${Math.floor((today.getDate()-1)/7)+1}`,p.w],m:[m,p.m],y:[String(Y),p.y]})}});
 render();
 </script><script>S.claims||={};S.pf||={a:3,bio:""};const RF=new URLSearchParams(window.location?.search).get("ref");if(RF&&!S.ref){S.ref=RF;save()}
-const refs=()=>Object.values(board||{}).filter(v=>v.pf?.ref==S.name).length;
+const refs=()=>Math.min(5,Object.values(board||{}).filter(v=>v.pf?.ref==S.name).length);
 const MILE=[[3,5],[7,10],[30,40],[100,100]];
 const basePoints=points;points=()=>{const t=basePoints(),best=stats().best;for(const[k,v]of Object.entries(S.claims)){const x=new Date(k+"T00:00");if(x.getFullYear()!=Y)continue;t.y+=v;if(x.getMonth()==today.getMonth()){t.m+=v;if(Math.floor((x.getDate()-1)/7)==Math.floor((today.getDate()-1)/7))t.w+=v}}for(const[d,p]of MILE)if(best>=d)t.y+=p;return t};
 const claimRun=()=>{let n=0,x=new Date(S.claims[dk(today)]?today:yday);while(S.claims[dk(x)]){n++;x.setDate(x.getDate()-1)}return n};
@@ -324,7 +338,7 @@ const beforeX=render;render=()=>{beforeX();if(T||!S.name)return;
   <h2>Choose your character</h2><div class="row">${[0,1,2,3,4].map(i=>`<button class="pick ${i==S.pf.a?"on":""}" data-av="${i}" aria-label="Character ${i+1}">${face(i)}</button>`).join("")}</div>
   <input id="bio" maxlength="60" aria-label="Bio" placeholder="Your bio" value="${esc(S.pf.bio)}"><input id="pass" type="password" aria-label="Passcode" placeholder="Leaderboard passcode" value="${esc(S.pass)}"><button class="blue" data-x="saveme">Save profile</button><p role="status">${msg}</p>
   <h2>Leagues</h2>${TIERS.map(([n,a,c],i)=>`<div class="tier" style="--k:${c};opacity:${y>=a?1:.5}"><div><b>${n}</b><div class="mu">${y>=a?"Unlocked":a-y+" points to go"}</div></div><span class="medal">${i+1}</span><div class="bar"><i style="width:${a?Math.min(100,y/a*100):100}%"></i></div></div>`).join("")}
-  <button id="tour" class="blue">Replay the tour</button><button id="out" class="blue">Change nickname</button>`}
+  <button id="tour" class="blue">Replay the tour</button><button id="out" class="blue">Log out</button>`}
  app.querySelectorAll?.(".num,.coin").forEach(el=>{const m=el.textContent.match(/^(\d+)(.*)/);if(!m||tab==seen)return;let i=0;const f=()=>{el.textContent=Math.round(m[1]*++i/30)+m[2];if(i<30)requestAnimationFrame(f)};requestAnimationFrame(f)});
  seen=tab;window.lucide?.createIcons()};
 let seen="";
@@ -334,11 +348,113 @@ document.addEventListener("click",e=>{const b=e.target.closest?.("button");if(!b
  else if(x=="open")rewards();else if(x=="back")leave();
  else if(x=="claim"){if(!rolled&&dk(now())==dk(today)&&!S.claims[dk(today)]){S.claims[dk(today)]=claimRun()%7==6?5:1;save();coins();rewards()}}
  else if(x=="share"){const url=location.origin+location.pathname+"?ref="+encodeURIComponent(S.name),text="Join me on Habitz. Ask me for your passcode.";navigator.share?navigator.share({text,url}).catch(()=>{}):navigator.clipboard?.writeText(text+" "+url).then(()=>b.textContent="Link copied")}
- else if(x=="saveme"){S.pf.bio=document.getElementById("bio").value.trim();S.pass=document.getElementById("pass").value;save();msg="Saved on this phone.";render();pushProfile()}});
+ else if(x=="saveme"){S.pf.bio=document.getElementById("bio").value.trim();S.pass=document.getElementById("pass").value;save();msg="Saved on this phone.";render();cloud(true)}});
 let phase=-1;
 function breath(up){try{const n=AC.currentTime,buf=AC.createBuffer(1,AC.sampleRate*4,AC.sampleRate),d=buf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
  const s=AC.createBufferSource(),f=AC.createBiquadFilter(),g=AC.createGain();s.buffer=buf;f.type="bandpass";f.Q.value=1.4;f.frequency.setValueAtTime(up?250:900,n);f.frequency.exponentialRampToValueAtTime(up?1100:200,n+3.8);
  g.gain.setValueAtTime(.001,n);g.gain.exponentialRampToValueAtTime(.45,n+(up?3:.6));g.gain.exponentialRampToValueAtTime(.001,n+3.9);s.connect(f).connect(g).connect(AC.destination);s.start(n);s.stop(n+4)}catch{}}
 setInterval(()=>{if(!T){phase=-1;return}const q=Math.floor((mins*60-(T.end-Date.now())/1000)/4);if(q!=phase){phase=q;if(q%2==0)breath(q%4==0)}},100);
-render();pushProfile();
-</script></body></html>
+render();
+</script><script>S.h||={};S.custom||=[];S.C||={};S.frozen||={};S.freeze||=0;S.spent||=0;S.own||=[];
+const ICONS="footprints brain book-open dumbbell moon apple target rocket sparkles droplet bike music pen-tool code coffee heart sun leaf guitar camera".split(" "),HUES="#4fd1a5 #8f8cff #ff5c8a #ff8a5c #6aa8ff #8bd450 #ffc83d #3dd6ff #d98cff".split(" ");
+const builtin=id=>AREAS.flatMap(a=>a[3]).find(h=>h[0]==id);
+function apply(){for(const[id,v]of Object.entries(S.h)){builtin(id)[1]=v.label;INFO[id][0]=v.icon;INFO[id][1]=v.color}}
+const coinsLeft=()=>points().y+20*refs()-S.spent;
+function thaw(){const gap=[];let x=new Date(yday);while(x>=start&&!daily(dk(x))&&!S.frozen[dk(x)]){gap.push(dk(x));x.setDate(x.getDate()-1)}
+ if(gap.length&&x>=start&&gap.length<=S.freeze){gap.forEach(k=>S.frozen[k]=1);S.freeze-=gap.length;save()}}
+const sheetEl=html=>{let p=document.getElementById("pg");if(!p){p=document.createElement("div");p.id="pg";p.className="page";document.body.append(p)}document.body.classList.add("intro");p.innerHTML=html;window.lucide?.createIcons()};
+const shutPage=()=>{document.getElementById("pg")?.remove();document.body.classList.remove("intro");render()};
+let ed;
+function editor(){sheetEl(`<button data-z="back">Back</button><h1>${ed.id?"Edit habit":"New habit"}</h1><input id="hn" maxlength="30" aria-label="Habit name" placeholder="Habit name" value="${esc(ed.label)}">
+ <h2>Icon</h2><div class="picks">${ICONS.map(i=>`<button data-i2="${i}" aria-label="${i}" class="${i==ed.icon?"on":""}">${ic(i)}</button>`).join("")}</div>
+ <h2>Colour</h2><div class="picks">${HUES.map(c=>`<button data-c="${c}" aria-label="Colour" style="background:${c}" class="${c==ed.color?"on":""}">&nbsp;</button>`).join("")}</div>
+ <h2>Reminder</h2><input id="ht" type="time" aria-label="Reminder time" value="${ed.rem||""}"><div class="picks">${[["day","Every day"],["miss","Only if I miss a day"]].map(([v,l])=>`<button data-md="${v}" class="${v==ed.mode?"on":""}">${l}</button>`).join("")}</div><p class="mu">Reminder times are saved. Sending arrives in the next update.</p>
+ <button class="blue" data-z="keep">Save habit</button>${ed.id&&!builtin(ed.id)?'<button class="blue danger" data-z="del">Delete habit</button>':""}<p class="mu">${builtin(ed.id)?"Built-in habits can’t be deleted.":"Personal habits don’t earn points."}</p>`)}
+function openEd(id){const c=S.custom.find(h=>h.id==id);ed=c?{...c}:builtin(id)?{id,label:builtin(id)[1],icon:INFO[id][0],color:INFO[id][1],mode:"day",...S.h[id]}:{id:"",label:"",icon:"heart",color:HUES[0],mode:"day"};editor()}
+const keepText=()=>{ed.label=document.getElementById("hn").value;ed.rem=document.getElementById("ht").value};
+const PRICE=[30,30,40,50,60,70,80,100,120,150];
+const pic=i=>`<span class="pav"><b>${i+1}</b><img src="avatars/${i+1}.png" alt="Avatar ${i+1}" onerror="this.remove()"></span>`;
+function shop(note=""){const free=now()<new Date(2027,1,1);sheetEl(`<div class="row"><button data-z="back">Back</button><b class="coin">${coinsLeft()} coins</b></div><h1>Shop</h1><p role="status">${note}</p><h2>Streak freeze (you have ${S.freeze})</h2>${free?'<p class="green">3 free freeze days until 31 January</p>':""}<div class="picks">${[[1,5],[2,12],[3,20]].map(([n,c])=>`<button data-fz="${n}" >${n} day<br>${free&&(S.freeUsed||0)+n<=3?"Free":c+" coins"}</button>`).join("")}</div>
+ <h2>Avatars</h2><div class="shelf">${PRICE.map((c,i)=>`<button data-buy="${i}">${pic(i)}${S.pf.img===i?"In use":S.own.includes(i)?"Use":c+" coins"}</button>`).join("")}</div>`)}
+const support=()=>sheetEl(`<button data-z="back">Back</button><h1>Buy me a protein shake</h1><p>If Habitz helps you, you can support it. It’s completely optional.</p><img class="qr" src="qr.png" alt="Payment QR code" onerror="this.replaceWith('QR code coming soon.')">`);
+const beforeM=render;render=()=>{beforeM();if(T||!S.name)return;
+ if(tab=="today"){const k=dk(sel);app.querySelector(".sheet")?.insertAdjacentHTML("beforeend",`<p class="mu">Swipe a habit left to edit it.</p><h2>My habits</h2><div class="list">${S.custom.map(h=>`<button class="it" data-mine="${h.id}" style="--k:${h.color}">${ic(h.icon,h.color)}<span>${esc(h.label)}</span>${ic(S.C[k]?.[h.id]?"circle-check-big":"circle",h.color)}</button>`).join("")}<button class="it" data-z="new">${ic("plus")}<span>New habit</span></button></div>`)}
+ if(tab=="me"){app.insertAdjacentHTML("beforeend",`<h2>More</h2><button class="blue" data-z="shop">Coin shop (${coinsLeft()})</button><input id="inv" aria-label="Invite code" placeholder="Invite code" value="${esc(S.invite||"")}"><input id="rf" aria-label="Referral code" placeholder="Referral code (friend’s nickname)" value="${esc(S.ref||"")}"><button class="blue" data-z="cloud">Save my account online</button><button class="blue" data-z="restore">Restore my account</button><button class="blue" data-z="shake">Buy me a protein shake</button>`);
+  if(S.pf.img>=0){const h=app.querySelector(".halo");if(h)h.innerHTML=pic(S.pf.img)}}
+ window.lucide?.createIcons()};
+const stateNow=()=>({D:S.D,C:S.C,h:S.h,custom:S.custom,claims:S.claims,frozen:S.frozen,freeze:S.freeze,spent:S.spent,own:S.own,min:S.min,pf:S.pf});
+async function call(body){const j=await(await fetch(API,{method:"POST",body:JSON.stringify(body)})).json();if(j.error)throw Error(j.error);return j}
+let sent="";
+async function cloud(loud){if(!API){if(loud){msg="Add your Sheet URL in config.js first.";render()}return}if(!S.pass)return loud&&(msg="Enter your 6-digit PIN first.",render());
+ const state=stateNow(),sig=JSON.stringify([state,S.ref]);if(!loud&&sig==sent)return;
+ const p=points(),m=pad(today.getMonth()+1),body={name:S.name,pass:S.pass,invite:S.invite,state,profile:{a:S.pf.a,bio:S.pf.bio,ref:S.ref}};
+ if(Y>=2027)Object.assign(body,{w:[`${m}-${Math.floor((today.getDate()-1)/7)+1}`,p.w],m:[m,p.m],y:[String(Y),p.y]});
+ try{board=await call(body);sent=sig;if(loud){msg="Saved online.";render()}}catch(e){if(loud){msg=esc(e.message);render()}}}
+sync=async()=>{if(!API)return;try{board=await(await fetch(API)).json()}catch{msg="Couldn’t reach the leaderboard."}render()};
+let x0=null,swiped=false;
+document.addEventListener("pointerdown",e=>{swiped=false;const r=e.target.closest?.("[data-h],[data-mine]");x0=r?[e.clientX,r.dataset.h||r.dataset.mine]:null});
+document.addEventListener("pointerup",e=>{if(x0&&x0[0]-e.clientX>60){swiped=true;openEd(x0[1])}x0=null});
+document.addEventListener("click",e=>{if(swiped){swiped=false;e.stopPropagation();return}const b=e.target.closest?.("button");if(!b)return;const d=b.dataset;
+ if(d.mine){if(canEdit()){const o=S.C[dk(sel)]||={};o[d.mine]=!o[d.mine];save();render()}}
+ else if(d.i2||d.c||d.md){keepText();if(d.i2)ed.icon=d.i2;if(d.c)ed.color=d.c;if(d.md)ed.mode=d.md;editor()}
+ else if(d.z=="new")openEd();else if(d.z=="back")shutPage();else if(d.z=="shop")shop();else if(d.z=="shake")support();
+ else if(d.z=="keep"){keepText();if(!ed.label.trim())return document.getElementById("hn").focus();if(builtin(ed.id)){S.h[ed.id]=ed;apply()}else{ed.id||="c"+Date.now();const i=S.custom.findIndex(h=>h.id==ed.id);i<0?S.custom.push(ed):S.custom[i]=ed}save();shutPage()}
+ else if(d.z=="del"){if(!d.sure){b.dataset.sure=1;b.textContent="Tap again to delete"}else{S.custom=S.custom.filter(h=>h.id!=ed.id);save();shutPage()}}
+ else if(d.fz){const n=+d.fz,free=now()<new Date(2027,1,1)&&(S.freeUsed||0)+n<=3,cost=free?0:[5,12,20][n-1];
+  if(S.freeze+n>3)return shop("You can hold 3 freeze days at most.");if(coinsLeft()<cost)return shop("Not enough coins yet.");
+  if(free)S.freeUsed=(S.freeUsed||0)+n;else S.spent+=cost;S.freeze+=n;save();thaw();shop("Freeze added.")}
+ else if(d.buy){const i=+d.buy;if(!S.own.includes(i)){if(coinsLeft()<PRICE[i])return shop("Not enough coins yet.");S.spent+=PRICE[i];S.own.push(i)}S.pf.img=i;save();shop("Avatar selected.")}
+ else if(d.z=="cloud"||d.z=="restore"){S.invite=document.getElementById("inv").value.trim();S.ref=document.getElementById("rf").value.trim();S.pass=document.getElementById("pass").value;save();
+  if(d.z=="cloud")cloud(true);else if(API)call({name:S.name,pass:S.pass,load:true}).then(j=>{Object.assign(S,j.state);save();location.reload()}).catch(x=>{msg=esc(x.message);render()})}},true);
+apply();thaw();render();setInterval(cloud,20000);
+</script><script>const TABS=["today","stats","med","rank","me"];let lastTab="today",slid="";
+const beforeZ=render;render=()=>{if(tab!=lastTab){slid=TABS.indexOf(tab)>TABS.indexOf(lastTab)?"fromR":"fromL";lastTab=tab}else slid="";beforeZ();
+ if(slid){app.className="";void app.offsetWidth;app.className=slid}
+ if(tab=="med"&&!T){const o=app.querySelector(".orb");if(o){o.id="orb";o.insertAdjacentHTML("afterend",'<p style="text-align:center"><b>Hold the orb</b> and breathe</p>')}}};
+let t0=null,hold;
+document.addEventListener("touchstart",e=>{t0=!T&&S.name&&!document.body.classList.contains("intro")&&!e.target.closest("button,input,label,#orb,.scroll,#over")?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});
+document.addEventListener("touchend",e=>{if(!t0)return;const dx=e.changedTouches[0].clientX-t0[0],dy=e.changedTouches[0].clientY-t0[1];t0=null;if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.5)return;const n=TABS.indexOf(tab)+(dx<0?1:-1);if(n>=0&&n<TABS.length){tab=TABS[n];msg="";scrollTo(0,0);render();if(tab=="rank")sync()}});
+let drag=null;
+const letGo=()=>{if(drag){drag[0].style.transform="";drag=null}clearTimeout(hold);document.getElementById("orb")?.classList.remove("hold")};
+document.addEventListener("pointerdown",e=>{const r=e.target.closest?.("[data-h],[data-mine]");if(r)drag=[r,e.clientX];
+ const o=e.target.closest?.("#orb");if(o){try{AC||=new AudioContext();AC.resume()}catch{}o.classList.add("hold");navigator.vibrate?.(30);hold=setTimeout(()=>begin(),1200)}});
+document.addEventListener("pointermove",e=>{if(drag)drag[0].style.transform=`translateX(${Math.max(-110,Math.min(0,e.clientX-drag[1]))}px)`});
+document.addEventListener("pointerup",letGo);document.addEventListener("pointercancel",letGo);
+let wrongClock=false;const realCan=canEdit;canEdit=()=>!wrongClock&&realCan();
+if(API)fetch(API+"?t=1").then(r=>r.json()).then(j=>{if(j.today&&j.today!=dk(now())){wrongClock=true;msg="Your phone’s date is wrong, so editing is locked.";render()}}).catch(()=>{});
+render();
+</script><script>const FC=[["#ffb27a","#f0641e"],["#8fd2ff","#2f7fd0"],["#f4f4f8","#a9adbd"],["#b4f58c","#3fbf5a"],["#ffe38a","#ffab14"]];
+document.body.insertAdjacentHTML("beforeend",`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${FC.map((c,i)=>`<radialGradient id="fg${i}" cx=".35" cy=".3" r=".8"><stop stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></radialGradient>`).join("")}</defs></svg>`);
+face=v=>{const body=['<rect x="8" y="12" width="84" height="80" rx="36"/>','<ellipse cx="50" cy="53" rx="46" ry="40"/>','<rect x="10" y="10" width="80" height="80" rx="30"/>','<circle cx="50" cy="50" r="44"/>',`<path d="${"M50 6"+[0,1,2,3,4,5,6,7].map(i=>{const a=(i+.5)*.785-1.571,b=(i+1)*.785-1.571;return`Q${50+54*Math.cos(a)} ${50+54*Math.sin(a)} ${50+42*Math.cos(b)} ${50+42*Math.sin(b)}`}).join("").replace("M","")}Z"/>`][v].replace("M50 650 6","M50 8");
+ const y=[72,70,67,63,61][v];return`<svg class="face" viewBox="0 0 100 100" aria-hidden="true"><g fill="url(#fg${v})">${body}</g><ellipse cx="36" cy="24" rx="14" ry="7" fill="#fff5" transform="rotate(-20 36 24)"/><g class="lids"><ellipse cx="35" cy="45" rx="9" ry="11" fill="#fff"/><ellipse cx="65" cy="45" rx="9" ry="11" fill="#fff"/><g class="pupils" fill="#171722"><circle cx="35" cy="47" r="5.5"/><circle cx="65" cy="47" r="5.5"/></g></g>${v>2?'<g fill="#ff5c7a55"><circle cx="22" cy="62" r="7"/><circle cx="78" cy="62" r="7"/></g>':""}<path d="M37 ${y}Q50 ${[58,63,67,80,90][v]} 63 ${y}" fill="${v==4?"#7a2233":"none"}" stroke="#171722" stroke-width="4.5" stroke-linecap="round"/></svg>`};
+PRICE.splice(0,10,20,20,25,25,30,30,35,40,45,50);
+const TINT=["#4f8dff","#ff8a3d","#3fd88a","#ff6ab0"],MARK=["brain","dumbbell","target","sparkles"];
+const weekDays=()=>[...Array(7)].map((_,i)=>new Date(Y,today.getMonth(),today.getDate()-i)).filter(x=>x>=start);
+function recap(){const ds=weekDays(),all=AREAS.flatMap(a=>a[3]).filter(h=>h[0]!="ai"),best=all.map(h=>[h[1],ds.filter(x=>S.D[dk(x)]?.[h[0]]).length]).sort((a,b)=>b[1]-a[1])[0],w=`${pad(today.getMonth()+1)}-${Math.floor((today.getDate()-1)/7)+1}`,rank=1+Object.entries(board||{}).filter(([n,v])=>n!=S.name&&(v.w?.[w]||0)>points().w).length;
+ overlay(`<h1>Your week</h1><p class="mu">Swipe the cards</p><div class="stack">${[["Active days",ds.filter(x=>daily(dk(x))).length+" of 7"],["Best habit",best[1]?esc(best[0]):"Not yet"],["Week points",points().w],["Your rank","#"+rank]].map(([l,v])=>`<div class="card" style="padding:50px 16px">${l}<div class="big">${v}</div></div>`).join("")}</div><button class="white" data-fx="share">Share</button><button class="white" data-fx="shut">Close</button>`,"#4f8dff")}
+const beforeU=render;render=()=>{beforeU();if(T||!S.name)return;
+ if(tab=="today"){const k=dk(sel),n=daily(k),h=now().getHours(),sc=app.querySelector(".scene");
+  if(sc)sc.outerHTML=`<div class="glow" style="--g:${h<12?"#ffc46b":h<18?"#8fe3a0":"#8f9bff"};--p:${n*45}deg;--b:${10+n*6}px"><div class="gring"><div><b>${Math.round(n*12.5)}%</b><span class="mu">${n} of 8 done</span></div></div></div>`;
+  const sheet=app.querySelector(".sheet"),list=sheet?.querySelector(".list");
+  if(list){list.previousElementSibling;AREAS.forEach((a,i)=>{const items=[...list.querySelectorAll("[data-h]")].filter(b=>a[3].some(x=>x[0]==b.dataset.h));if(!items.length)return;const done=items.filter(b=>b.getAttribute("aria-pressed")=="true").length,t=document.createElement("div");t.className="cat"+(done==items.length?" full":"");t.setAttribute("aria-label",a[0]);t.style.cssText=`--c:${TINT[i]};--f:${done/items.length*100-(done?0:12)}%;animation-delay:${i*.08}s`;t.innerHTML=ic(MARK[i]);items.forEach(b=>{b.style.setProperty("--k",TINT[i]);b.querySelectorAll("svg").forEach(s=>s.style.setProperty("--k",TINT[i]));t.append(b)});sheet.insertBefore(t,list)})}
+  sheet?.querySelectorAll("h2").forEach(e=>e.remove());
+  if(today.getDay()==0)sheet?.insertAdjacentHTML("afterbegin",'<button class="shoptile" data-u="recap"><span><b>Your week is ready</b><br><span class="mu">Tap for the recap</span></span></button>');
+  if(daily(dk(today))==8&&S.perfect!=dk(today)){S.perfect=dk(today);save();overlay(`<h1>Perfect day</h1>${face(4)}<p>All 8 habits done.</p><button class="white" data-fx="share">Share</button><button class="white" data-fx="shut">Close</button>`,"#ffc928");coins()}}
+ if(tab=="stats")app.insertAdjacentHTML("afterbegin",'<button class="shoptile" data-u="recap"><span><b>Weekly recap</b><br><span class="mu">Your week in cards</span></span></button>');
+ if(tab=="me"){const s=stats(),y=points().y+20*refs();
+  app.innerHTML=`<div class="head">${S.pf.img>=0?pic(S.pf.img):face(S.pf.a)}<div><h1 style="text-align:left">${esc(S.name)}</h1><div class="mu">${esc(S.pf.bio||"No bio yet")}<br>Level ${s.lv}, ${y} points, best streak ${s.best}</div></div></div>
+  <div class="stack scroll">${TIERS.map(([n,a,c],i)=>`<div class="lg" style="--k:${c};opacity:${y>=a?1:.6}"><span class="medal" style="--k:${c}">${i+1}</span><div style="flex:1"><b>${n}</b><div class="mu">${y>=a?"Unlocked":a-y+" points to go"}</div><div class="bar" style="--k:${c}"><i style="width:${a?Math.min(100,y/a*100):100}%"></i></div></div></div>`).join("")}</div>
+  <button class="shoptile" data-z="shop"><span><b>${coinsLeft()} coins to spend</b><br><span class="mu">New avatars and streak freezes</span></span>${[0,4,9].map(pic).join("")}</button>
+  <details><summary>Edit profile</summary><div class="row" style="margin-top:10px">${[0,1,2,3,4].map(i=>`<button class="pick ${i==S.pf.a&&!(S.pf.img>=0)?"on":""}" data-av="${i}" data-u="face" aria-label="Character ${i+1}">${face(i)}</button>`).join("")}</div><input id="bio" maxlength="60" aria-label="Bio" placeholder="Your bio" value="${esc(S.pf.bio)}"><button class="blue" data-x="saveme">Save</button></details>
+  <details><summary>Account and backup</summary><input id="pass" type="password" inputmode="numeric" maxlength="6" aria-label="PIN" placeholder="6-digit PIN" value="${esc(S.pass)}"><input id="inv" aria-label="Invite code" placeholder="Invite code" value="${esc(S.invite||"")}"><input id="rf" aria-label="Referral code" placeholder="Referral code (friend’s nickname)" value="${esc(S.ref||"")}"><button class="blue" data-z="cloud">Save online</button><button class="blue" data-z="restore">Restore account</button></details>
+  <p role="status">${msg}</p><div class="links"><button id="tour">Replay tour</button><button id="out">Log out</button><button data-u="qr">Buy me a protein shake</button></div><img id="qr" class="qr" hidden alt="Payment QR code" src="qr.png" onerror="this.alt='QR code coming soon'">`}
+ window.lucide?.createIcons()};
+document.addEventListener("click",e=>{const f=e.target.closest?.(".face");if(f){f.classList.remove("joy");void f.getBoundingClientRect();f.classList.add("joy")}
+ const b=e.target.closest?.("button");if(!b)return;if(b.dataset.u=="recap")recap();if(b.dataset.u=="face"){delete S.pf.img;save();render()}
+ if(b.dataset.u=="qr"){const q=document.getElementById("qr");q.hidden=!q.hidden;q.scrollIntoView?.({behavior:"smooth"})}});
+render();
+</script><script>const basic=i=>`<img class="bav" src="basic${i+1}.png" alt="Avatar ${i+1}">`;
+const beforeAv=render;render=()=>{beforeAv();if(T||!S.name)return;
+ if(tab=="me"){const f=app.querySelector(".head>.face");if(f)f.outerHTML=basic(S.pf.a);app.querySelectorAll("[data-av]").forEach(b=>b.innerHTML=basic(+b.dataset.av))}
+ if(tab=="rank")app.querySelectorAll(".place,.rankrow").forEach(el=>{const n=el.querySelector(".nm,span:nth-of-type(2)")?.textContent,v=el.querySelector(".ava:not(.empty)");if(!v)return;const a=n==S.name?S.pf.a:board?.[n]?.pf?.a;if(n==S.name&&S.pf.img>=0)v.innerHTML=pic(S.pf.img);else if(a>=0&&a<5)v.innerHTML=basic(a)})};
+render();</script></body></html>
