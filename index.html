@@ -97,8 +97,13 @@ main{touch-action:pan-y;min-height:100vh}.fromR{animation:fr .35s cubic-bezier(.
 .stack{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:12px}.stack>*{flex:0 0 82%;scroll-snap-align:start}.lg{display:flex;align-items:center;gap:12px;padding:12px;border-radius:20px;border:1px solid color-mix(in srgb,var(--k) 60%,transparent);background:linear-gradient(120deg,color-mix(in srgb,var(--k) 35%,#ffffff0a),#ffffff08)}.lg .medal{width:38px;height:38px;font-size:17px;flex:none}
 .shoptile{width:100%;display:flex;align-items:center;gap:12px;margin-top:12px;text-align:left;border-radius:22px;background:linear-gradient(120deg,#7b4dff99,#ff7a2f66);border:1px solid #ffffff40;padding:14px}.shoptile span:first-child{flex:1}.shoptile .pav{width:42px;height:42px;margin:0 0 0 -22px;border:2px solid #fff8;animation:float 3s infinite}
 details{margin-top:12px;border-radius:20px;background:#ffffff0d;border:1px solid #ffffff20;padding:12px 16px}summary{cursor:pointer}.links{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:26px}.links button{background:none;font-size:12px;color:#aaa;text-decoration:underline;padding:6px}.head{display:flex;gap:14px;align-items:center;margin-bottom:12px}.head .face,.head .pav{width:72px;height:72px;margin:0}
-</style><style>.bav{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block}.head>.bav{width:72px;height:72px;flex:none;border:2px solid #fff6}.ava .bav,.ava .pav{width:100%;height:100%;margin:0}</style></head><body><script src="config.js"></script><script>try{const b=new Date()<new Date(2027,0,1)?"test4":"2027";if(localStorage.habitzBuild!=b){localStorage.removeItem("arena3");localStorage.habitzBuild=b}}catch{}</script><div id="cover" style="position:fixed;inset:0;z-index:19;background:#2b96ff"></div><main id="app"></main><nav id="nav" aria-label="Main"></nav><script>
-const API=window.HABITZ_API||""; // paste your Cloudflare Worker URL here
+</style><style>.bav{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block}.head>.bav{width:72px;height:72px;flex:none;border:2px solid #fff6}.ava .bav,.ava .pav{width:100%;height:100%;margin:0}</style><style>main{position:relative}.glow{overflow:visible}.glow:before{display:none}
+.aura{position:absolute;z-index:-1;top:-18px;left:50%;width:100vw;margin-left:-50vw;height:620px;overflow:hidden;pointer-events:none;-webkit-mask:linear-gradient(#000 35%,#000a 55%,transparent 92%);mask:linear-gradient(#000 35%,#000a 55%,transparent 92%)}
+.aura i{position:absolute;display:block;border-radius:50%}.rib{width:130%;height:180px;left:-40%;top:70px;background:var(--g);filter:blur(70px);opacity:.4;animation:drift2 11s ease-in-out infinite alternate}.rib.two{left:20%;top:230px;background:#5b6cff;animation-duration:15s;animation-delay:-6s}@keyframes drift2{to{transform:translate(30%,40px) rotate(12deg) scale(1.2)}}
+.planet{width:760px;height:760px;left:calc(50% - 250px);top:200px;box-shadow:inset 22px 26px 60px -14px var(--g),-6px -8px 40px -10px var(--g);animation:sway 10s ease-in-out infinite alternate}
+.aura b{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 3.5s infinite}
+</style></head><body><script src="config.js"></script><script>try{const b=new Date()<new Date(2027,0,1)?"test4":"2027";if(localStorage.habitzBuild!=b){localStorage.removeItem("arena3");localStorage.habitzBuild=b}}catch{}</script><div id="cover" style="position:fixed;inset:0;z-index:19;background:#2b96ff"></div><main id="app"></main><nav id="nav" aria-label="Main"></nav><script>
+const API=window.HABITZ_API||"https://script.google.com/macros/s/AKfycbzZji42_eSrudL6sYGRllj_0xDCvjEvVMAo-TLFbS29mDPo-ExqbJ8Q7KyBOW1_oZrV/exec"; // paste your Cloudflare Worker URL here
 const AREAS=[["Mind",.2,"#ff9d97",[["walk","20-min walk",7],["med","Meditate",7],["read","Reading",7]]],
 ["Body",.2,"#ffd45c",[["work","Workout",3],["sleep","Good sleep",5],["food","Clean food",5]]],
 ["Career",.5,"#6fe3a5",[["depth","Depth work",5],["breadth","Breadth skill",2]]],
@@ -387,9 +392,9 @@ async function call(body){const j=await(await fetch(API,{method:"POST",body:JSON
 let sent="";
 async function cloud(loud){if(!API){if(loud){msg="Add your Sheet URL in config.js first.";render()}return}if(!S.pass)return loud&&(msg="Enter your 6-digit PIN first.",render());
  const state=stateNow(),sig=JSON.stringify([state,S.ref]);if(!loud&&sig==sent)return;
- const p=points(),m=pad(today.getMonth()+1),body={name:S.name,pass:S.pass,invite:S.invite,state,profile:{a:S.pf.a,bio:S.pf.bio,ref:S.ref}};
+ const p=points(),m=pad(today.getMonth()+1),body={name:S.name,pass:S.pass,invite:S.invite,state,profile:{a:S.pf.a,bio:S.pf.bio,ref:S.ref,img:S.pf.img??-1}};
  if(Y>=2027)Object.assign(body,{w:[`${m}-${Math.floor((today.getDate()-1)/7)+1}`,p.w],m:[m,p.m],y:[String(Y),p.y]});
- try{board=await call(body);sent=sig;if(loud){msg="Saved online.";render()}}catch(e){if(loud){msg=esc(e.message);render()}}}
+ try{board=await call(body);sent=sig;window.NET="Account saved to your Sheet.";if(loud){msg="Saved online.";render()}}catch(e){window.NET="Not connected: "+e.message;if(loud){msg=esc(window.NET);render()}}}
 sync=async()=>{if(!API)return;try{board=await(await fetch(API)).json()}catch{msg="Couldn’t reach the leaderboard."}render()};
 let x0=null,swiped=false;
 document.addEventListener("pointerdown",e=>{swiped=false;const r=e.target.closest?.("[data-h],[data-mine]");x0=r?[e.clientX,r.dataset.h||r.dataset.mine]:null});
@@ -457,4 +462,21 @@ render();
 const beforeAv=render;render=()=>{beforeAv();if(T||!S.name)return;
  if(tab=="me"){const f=app.querySelector(".head>.face");if(f)f.outerHTML=basic(S.pf.a);app.querySelectorAll("[data-av]").forEach(b=>b.innerHTML=basic(+b.dataset.av))}
  if(tab=="rank")app.querySelectorAll(".place,.rankrow").forEach(el=>{const n=el.querySelector(".nm,span:nth-of-type(2)")?.textContent,v=el.querySelector(".ava:not(.empty)");if(!v)return;const a=n==S.name?S.pf.a:board?.[n]?.pf?.a;if(n==S.name&&S.pf.img>=0)v.innerHTML=pic(S.pf.img);else if(a>=0&&a<5)v.innerHTML=basic(a)})};
-render();</script></body></html>
+render();</script><script>window.NET||="Not saved online yet.";
+const u8=s=>Uint8Array.from(atob(s.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0));
+async function remind(){try{
+ if(!("PushManager" in window))throw Error("Open the site in Chrome, Edge or Firefox.");
+ if(await Notification.requestPermission()!="granted")throw Error("Notifications are blocked in browser settings.");
+ await cloud(true);
+ await navigator.serviceWorker.register("sw.js?api="+encodeURIComponent(API));const reg=await navigator.serviceWorker.ready;
+ const{key}=await(await fetch(API+"?k=1")).json();await(await reg.pushManager.getSubscription())?.unsubscribe();
+ const sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(key)});
+ await call({name:S.name,pass:S.pass,sub:sub.endpoint});S.push=true;save();msg="Reminders are on."}catch(e){msg=esc(e.message)}render()}
+const beforeN=render;render=()=>{beforeN();if(T||!S.name)return;
+ if(tab=="today"){const g=app.querySelector(".glow");if(g){const c=g.style.getPropertyValue("--g");app.insertAdjacentHTML("afterbegin",`<div class="aura" style="--g:${c}" aria-hidden="true"><i class="rib"></i><i class="rib two"></i><i class="planet"></i>${[...Array(28)].map((_,i)=>`<b style="left:${i*37%100}%;top:${i*53%70}%;animation-delay:-${i*.7}s"></b>`).join("")}</div>`)}
+  if(!S.push)app.querySelector(".sheet")?.insertAdjacentHTML("afterbegin",'<button class="shoptile" data-n="on"><span><b>Turn on reminders</b><br><span class="mu">So your streak never slips by</span></span></button>')}
+ if(tab=="me")app.querySelector(".links")?.insertAdjacentHTML("beforebegin",`<button class="shoptile" data-n="on"><span><b>${S.push?"Reminders are on":"Turn on reminders"}</b><br><span class="mu">${esc(window.NET)}</span></span></button>`);
+ if(tab=="rank")app.querySelectorAll(".place,.rankrow").forEach(el=>{const n=el.querySelector(".nm,span:nth-of-type(2)")?.textContent,v=el.querySelector(".ava"),i=board?.[n]?.pf?.img;if(v&&n!=S.name&&i>=0)v.innerHTML=pic(i)})};
+document.addEventListener("click",e=>{if(e.target.closest?.('[data-n="on"]'))remind()});
+render();setTimeout(cloud,1500);
+</script></body></html>
